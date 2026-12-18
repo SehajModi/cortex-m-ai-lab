@@ -5,7 +5,8 @@
 .section .isr_vector, "a"
     .word _estack              @ word 0: initial stack pointer
     .word Reset_Handler        @ word 1: where code starts
-
+    .word NMI_Handler
+    .word HardFault_Handler
 .section .text
 .global Reset_Handler
 .type Reset_Handler, %function

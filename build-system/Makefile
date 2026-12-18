@@ -7,7 +7,7 @@ LDFLAGS = -T linker.ld -nostdlib -Wl,-Map=blink.map
 
 all: blink.elf blink.bin
 
-blink.elf: startup.o main.o
+blink.elf: startup.o main.o fault_handler.o
 	$(CC) $(CFLAGS) $(LDFLAGS) $^ -o $@
 
 %.o: %.c
